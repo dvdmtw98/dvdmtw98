@@ -16,4 +16,4 @@ jobs:
       - name: Pull in blog posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://blog.davidvarghese.net/feed.xml"
+          feed_list: "https://blog.davidvarghese.com/feed.xml"
